@@ -1,3 +1,5 @@
+![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
+
 # Proceso de ejecución
 
 Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la siguiente estrategia:
