@@ -7,7 +7,7 @@
 
 | APK | Feature |Scenario | conclusión |
 |---|---|---|---|
-|6 mutante|Before do |  1| java.lang.RuntimeException |
+|6 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to resume activity {com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.TextView.setText(java.lang.CharSequence)' on a null object reference |
 
 ## Fase 2 (Errores)
 
