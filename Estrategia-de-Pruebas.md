@@ -33,6 +33,7 @@ El objetivo principal es encontrar el mayor número posible de defectos en un co
 
 A este corte las pruebas serán de tipo automáticas desde un nivel de pruebas aceptación / sistema
 
-|         | Aceptación | Sistema | Integración | Unitaria |
-|---------|:----------:|:-------:|:-----------:|:--------:|
-| End2End |     ✔️     |   ✔️   |             |          |
+|                             | Aceptación | Sistema | Integración | Unitaria |
+|-----------------------------|:----------:|:-------:|:-----------:|:--------:|
+| Smoke(Exploratorias)        |            |   ✔️   |              |          |
+| End2End(Calabash-android)   |     ✔️     |   ✔️   |             |          |
