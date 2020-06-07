@@ -2,9 +2,16 @@
 
 # Resultados
 
+## Fase 1 (Triviales)
 
 
-
-| APK | Calabash Escenarios | Cabalash duración |conclusión |
+| APK | Feature |Scenario | conclusión |
 |---|---|---|---|
-|9 mutante EJEMPLO|19/19|3m43.625s|java.lang.NullPointerException |
+|9 mutante EJEMPLO| |  | java.lang.NullPointerException |
+
+## Fase 2 (Errores)
+
+
+| APK | Feature |Scenario | conclusión |
+|---|---|---|---|
+|9 mutante EJEMPLO| |  | java.lang.NullPointerException ||
