@@ -38,6 +38,7 @@
 ### Resultados
 
 ![](https://raw.github.com/jssosa10/Practico2/master/src/common/images/VRT_1.jpeg)
-| APK | | Diferencia|
+
+| APK | Diferencia|
 |---|---|
 | EJEMPLO | EJEMPLO |
