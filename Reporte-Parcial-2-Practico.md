@@ -24,4 +24,12 @@ Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la
 |---|---|
 |1110|703|
 
+# Resultados
+
+Una descripción detallada de los resultados se encuentra en:
+[Detalle](https://github.com/jssosa10/Practico2/wiki/Resultado-de-las-pruebas)
+Los datos originales de la muestra estan disponibles en: 
+[Datos Muestra](https://github.com/jssosa10/Resultados-Practico2) 
+Los datos completos de los resultados se encuentran en: 
+
 
