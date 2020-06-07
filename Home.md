@@ -1,8 +1,10 @@
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/logo-uniandes.png)
+
 # Integrantes
-![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/angela-bio.jpg)
-![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/javier-bio.jpg)
-![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/ramiro-bio.jpg)
-![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/juan-bio.jpg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/angela-bio.jpg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/javier-bio.jpg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/ramiro-bio.jpg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/juan-bio.jpg)
 
 Nuestros colaboradores son cuatro estudiantes de la Universidad de los Andes
 - [x] Angela Patricia Anaya Castañeda:
