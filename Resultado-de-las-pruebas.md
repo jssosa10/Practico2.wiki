@@ -7,7 +7,7 @@
 
 | APK | Feature |Scenario | conclusión |
 |---|---|---|---|
-|9 mutante EJEMPLO| |  | java.lang.NullPointerException |
+|6 mutante|Before do |  1| save_without_filling_fields__end |
 
 ## Fase 2 (Errores)
 
