@@ -24,6 +24,12 @@ Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la
 |---|---|
 |1110|703|
 
+## Fase 2
+
+| Total mutantes probados | Total Errores Encontrados |
+|---|---|
+|9|9|
+
 # Resultados
 
 * Una descripción detallada de los resultados se encuentra en
