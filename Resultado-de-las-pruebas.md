@@ -36,6 +36,8 @@
 ## Fase 3 (VRT)
 
 ### Resultados
-| APK | Feature |Scenario | Diferencia|
-|---|---|---|---|
-| EJEMPLO | EJEMPLO |EJEMPLO | EJEMPLO |
+
+![](https://raw.github.com/jssosa10/Practico2/master/src/common/images/VRT_1.jpeg)
+| APK | | Diferencia|
+|---|---|
+| EJEMPLO | EJEMPLO |
