@@ -41,52 +41,52 @@
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-|23|Cross functionality |Show Service Intervals|  Se detiene la aplicación |
+|23|Cross functionality |Show Service Intervals Template|  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_2.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 31 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_3.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 26 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_4.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 300 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_5.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 25 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_6.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 24 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_7.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 9 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_8.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 123 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_9.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 23 |     | Feature   |  Se detiene la aplicación |
+| 1220 |Record fillup events & show history |Show fillup form|  Se detiene la aplicación |
