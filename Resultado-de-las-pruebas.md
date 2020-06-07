@@ -20,6 +20,17 @@
 
 ## Fase 2 (Errores)
 
-| APK | Feature |Scenario | conclusión |
+| APK | Feature |Scenario | Conclusión |
 |---|---|---|---|
-|9 mutante EJEMPLO| |  | java.lang.NullPointerException ||
+|1 | Show all Statistics | Show general statistics | java.lang.NullPointerException |
+|95 | Manage all Vehicles | Retrieve "Car" vehicle type | java.lang.NullPointerException |
+|121 | Manage all Vehicles| Show vehicle form | java.lang.VerifyError: register index out of range|
+|147 | Record fillup events & show history | Record fillup events | (no cumple con oráculo) |
+|171 | Show all Statistics | Show "Fuel economy" statistics | android.content.res.Resources$NotFoundException: String resource ID #0x0|
+|1003 | Show all Statistics | Show "Distance between fillups" statistics | android.content.res.Resources$NotFoundException: String resource ID #0x0 ||
+|1035 | Show all Statistics | Show "Smallest fillup" detailed statistics | (no cumple con oráculo) |
+|1375 | Manage all Vehicles | Update "Sedan" vehicle type  | (no cumple con oraculo) |
+|2040 | Record fillup events & show history | Show history | (no cumple con oraculo) |
+|2058 | Record fillup events & show history | Show history | (no cumple con oraculo) |
+
+## Fase 3 (VRT)
