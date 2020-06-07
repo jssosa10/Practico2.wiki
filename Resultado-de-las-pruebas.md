@@ -59,7 +59,7 @@
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 300 |     | Feature   |  No se importa el back up |
+| 300 |  Cross functionality   | Show import   |  No se importa el back up |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_5.jpeg)
 
