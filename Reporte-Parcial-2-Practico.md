@@ -28,7 +28,7 @@ Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la
 
 | Total mutantes probados | Total Errores Encontrados |
 |---|---|
-|9|9|
+|50|9|
 
 # Resultados
 
