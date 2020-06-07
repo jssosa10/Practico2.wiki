@@ -10,18 +10,6 @@ Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la
    5min en cada mutante, se tomo una muestra de mutantes.
 3. En fase 3 se realiza vrt y se aplica a los mutantes que sobrevivieron 
 
-
-# Descripción de los Mutantes
-
-1. Mutante 1:
- + Descripción del caso de pruebas que reproduce el defecto, incluyendo el apk en el que se encontró un defecto
-
- + Script o código que reproduce el defecto detallando la herramienta/tecnología usada
-
- + Descripción del error, ej, null pointer exception, timeout, texto inválido, etc.
-
- + No olvide que es regresión, por lo tanto se debe usar VRT cuando aplique
-
 # Resumen Resultados
 
 ## Fase 1
