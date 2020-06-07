@@ -83,7 +83,7 @@
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 123 |     | Feature   |  No estan los inputs "When to remind" |
+| 123 | Cross functionality    |  Show Service Intervals   |  No estan los inputs "When to remind" |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_9.jpeg)
 
