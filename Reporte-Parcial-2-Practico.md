@@ -22,5 +22,18 @@ Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la
 
  + No olvide que es regresión, por lo tanto se debe usar VRT cuando aplique
 
+# Resumen Resultados
+
+## Fase 1
+
+| Total mutantes probados | Total Errores Encontrados |
+|---|---|
+|4546|363|
+
+## Fase 2
+
+| Total mutantes probados | Total Errores Encontrados |
+|---|---|
+|1110|703|
 
 
