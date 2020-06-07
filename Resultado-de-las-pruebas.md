@@ -13,6 +13,8 @@
 |2840 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: android.view.InflateException: Binary XML file line #5: Binary XML file line #5: Error inflating class com.evancharlton.mileage.views.CursorSpinner|
 |2916 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: android.view.InflateException: Binary XML file line #14: Binary XML file line #14: Error inflating class |
 |3523 mutante|Test Fillup Feature | Save without filling fields| failed to verify: void com.evancharlton.mileage.FillupActivity.populateUI(): [0x23] register v3 has type Zero/null but expected Long (Low Half) (declaration of 'com.evancharlton.mileage.FillupActivity' appears in /data/app/com.evancharlton.mileage-wG_vXTfNb54Ix4uQ5lnM0g==/base.apk) |
+|3626 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to resume activity {com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.EditText.setHint(java.lang.CharSequence)' on a null object reference |
+
 
 ## Fase 2 (Errores)|
 |1660 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.Mileage}: java.lang.IllegalArgumentException: tag must be non-null|
