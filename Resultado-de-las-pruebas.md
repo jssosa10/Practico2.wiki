@@ -45,48 +45,48 @@
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_2.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_3.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_4.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_5.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_6.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_7.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_8.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_9.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
