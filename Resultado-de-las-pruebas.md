@@ -11,6 +11,7 @@
 |705 mutante|Test Fillup Feature | Save without filling fields| failed to verify: com.evancharlton.mileage.dao.Vehicle com.evancharlton.mileage.dao.Vehicle.loadById(android.content.Context, long): [0x4] register v9|
 |1055 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: android.view.InflateException: Binary XML file line #5: Binary XML file line #5: Error inflating class com.evancharlton.mileage.views.CursorSpinner|
 |2840 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: android.view.InflateException: Binary XML file line #5: Binary XML file line #5: Error inflating class com.evancharlton.mileage.views.CursorSpinner|
+|2916 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.FillupActivity}: android.view.InflateException: Binary XML file line #14: Binary XML file line #14: Error inflating class |
 
 ## Fase 2 (Errores)|
 |1660 mutante|Test Fillup Feature | Save without filling fields| java.lang.RuntimeException: Unable to start activity ComponentInfo{com.evancharlton.mileage/com.evancharlton.mileage.Mileage}: java.lang.IllegalArgumentException: tag must be non-null|
