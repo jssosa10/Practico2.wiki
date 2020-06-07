@@ -71,13 +71,13 @@
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 24 |     | Feature   |  Se detiene la aplicación |
+| 24 |  Cross functionality |	Show Service Intervals Template   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_7.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 9 |     | Feature   |  Se detiene la aplicación |
+| 9 |  Cross functionality   | Show import   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_8.jpeg)
 
