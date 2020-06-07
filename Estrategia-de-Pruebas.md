@@ -38,7 +38,9 @@ Se realizan unas pruebas exploratorias (smoke) donde se detectan las siguientes 
 Del producto de esta exploracion se desarrolla una suite de pruebas E2E con las siguientes características:
 
 * 4 _Features_ a probar con 77 _Scenarios_
-* Mas de 750 pasos de interacción exitosos
+* Mas de 750 _Steps_ de interacción exitosos
+
+Se puede ver la suite de pruebas E2E en el siguiente enlace: [https://github.com/jssosa10/Practico2/tree/master/features](https://github.com/jssosa10/Practico2/tree/master/features)
 
 # AUT:
 
