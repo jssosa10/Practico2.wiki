@@ -35,13 +35,13 @@
 
 ## Fase 3 (VRT)
 
-### Resultados Threshold 73%
+### Resultados
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_1.jpeg)
 
-| APK | Scenario |  Diferencia|
-|---| --- | ---|
-| 23 |       |  Se detiene la aplicación |
+| APK | Feature | Scenario |  Diferencia|
+|---| --- | --- | ---|
+| 23 |     | Feature   |  Se detiene la aplicación |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_2.jpeg)
 
