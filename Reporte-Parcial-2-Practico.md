@@ -30,6 +30,6 @@ Para encontrar la mayoría de mutantes en el menor tiempo posible, se realizo la
 [Detalle](https://github.com/jssosa10/Practico2/wiki/Resultado-de-las-pruebas)
 * Los datos originales de la muestra estan disponibles en 
 [Datos Muestra](https://github.com/jssosa10/Resultados-Practico2) 
-* Los datos completos de los resultados se encuentran en 
+* Los datos completos de los resultados se encuentran en [Datos](https://uniandes-my.sharepoint.com/:u:/g/personal/js_sosa10_uniandes_edu_co/Eb-jVe4zo-RDg2I6AiGHJtABMqAI2ur7ho5amp_6f7svBg?e=VtmqkJ)
 
 
