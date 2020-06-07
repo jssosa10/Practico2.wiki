@@ -37,49 +37,49 @@
 
 ### Resultados
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_1.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_1_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 |23|Cross functionality |Show Service Intervals Template|  Se detiene la aplicación |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_2.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_2_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 | 31 | Cross functionality |Show Service Intervals  |  Se detiene la aplicación |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_3.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_3_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 | 26 | Cross functionality |Show Service Intervals Template  |  Se detiene la aplicación |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_4.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_4_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 | 300 |  Cross functionality   | Show import   |  No se importa el back up |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_5.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_5_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 | 25 | Cross functionality   |	Show Service Intervals Template   |  Se detiene la aplicación |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_6.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_6_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 | 24 |  Cross functionality |	Show Service Intervals Template   |  Se detiene la aplicación |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_7.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_7_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
 | 9 |  Cross functionality   | Show import   |  Se detiene la aplicación |
 
-![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_8.jpeg)
+![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_8_new.jpeg)
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
