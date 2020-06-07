@@ -59,7 +59,7 @@
 
 | APK | Feature | Scenario |  Diferencia|
 |---| --- | --- | ---|
-| 300 |     | Feature   |  Se detiene la aplicación |
+| 300 |     | Feature   |  No se importa el back up |
 
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/VRT_5.jpeg)
 
