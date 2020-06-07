@@ -2,7 +2,7 @@
 
 # Descripción
 
-El objetivo principal es encontrar el mayor número posible de defectos en un conjunto de versiones modificadas de un Aplicación mobil.
+El objetivo principal es encontrar el mayor número posible de defectos en un conjunto de versiones modificadas de un Aplicación móvil.
 
 # Contexto
 
