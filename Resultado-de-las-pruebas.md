@@ -34,3 +34,8 @@
 |2058 | Record fillup events & show history | Show history | (no cumple con oraculo) |
 
 ## Fase 3 (VRT)
+
+### Resultados
+| APK | Feature |Scenario | Diferencia|
+|---|---|---|---|
+| EJEMPLO | EJEMPLO |EJEMPLO | EJEMPLO |
