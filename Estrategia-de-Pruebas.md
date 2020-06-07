@@ -11,7 +11,6 @@ El objetivo principal es encontrar el mayor número posible de defectos en un co
    * Se cuenta con una semana para lograr el objetivo principal
    * Se cuenta con 12 horas hombre para desarrollar los scripts de pruebas, ajustar una herramienta de automatización a las necesidades requeridas y crear un reporte de los resultados.
    * Se dispone con un maximo de 168 horas por lo que de ser necesario se debe aumentar el numero de maquinas disponibles.
-   * Se dispone de 400 dolares en creditos de Google Cloud.
    * No se dipone de recursos economicos adicionales.  
 
 * Herramientas a usar
