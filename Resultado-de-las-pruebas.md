@@ -7,7 +7,7 @@
 
 | APK | Feature |Scenario | conclusión |
 |---|---|---|---|
-|6 mutante|Before do |  1| save_without_filling_fields__end |
+|6 mutante|Before do |  1| java.lang.RuntimeException |
 
 ## Fase 2 (Errores)
 
