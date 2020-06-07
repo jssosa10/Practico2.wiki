@@ -20,7 +20,10 @@ El objetivo principal es encontrar el mayor número posible de defectos en un co
 
 # Objetivos
 
++ Realizar Pruebas exploratorias sobre la aplicación movil
 + Encontrar defectos en los mutantes de la aplicación baseline.
++ Evaluar la calidad de la suite de pruebas usando un proceso de Mutation Testing.
++ Construir una aplicación(scripts) que automatice la prueba sobre los mutantes
 
 # AUT:
 
