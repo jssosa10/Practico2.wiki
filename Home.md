@@ -6,7 +6,7 @@
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/ramiro-bio.jpg)
 ![](https://raw.github.com/jssosa10/Practico2/master/common/images/juan-bio.jpg)
 
-Nuestros colaboradores son cuatro estudiantes de la Universidad de los Andes
+Estudiantes de Maestría de la Universidad de los Andes
 - [x] Angela Patricia Anaya Castañeda:
     - Estudiante MATI - 201510682
     - Fortalezas en Back-end / Java 👩🏻‍💻
